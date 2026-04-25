@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "OpenCartV1"
+		},
+		{
+			"path": "Play Wright"
+		},
+		{
+			"path": "RestAPI"
+		},
+		{
+			"path": "RestAssuredTraining"
+		},
+		{
+			"path": "Selenium_tetsing"
+		},
+		{
+			"path": "SeleniumLearn"
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "interactive",
+		"maven.view": "flat",
+		"java.compile.nullAnalysis.mode": "automatic",
+		"java.project.sourcePaths": []
+	}
+}

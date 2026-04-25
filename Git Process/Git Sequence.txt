@@ -1,0 +1,1 @@
+Clone → Branch → Code → Add → Commit → Push → PR → Review → Merge
